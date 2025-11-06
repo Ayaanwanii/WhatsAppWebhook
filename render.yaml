@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: whatsapp-fast-assistant
+    env: docker
+    plan: starter   # pick a paid plan to avoid sleeping; change as needed
+    autoDeploy: true
+    healthCheckPath: /
+    # If you need more CPU/RAM for Whisper, bump the plan or set:
+    # numInstances: 1
+    # scaling: manual
+    envVars:
+      - key: TWILIO_ACCOUNT_SID
+        sync: false
+      - key: TWILIO_AUTH_TOKEN
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false

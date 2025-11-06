@@ -1,0 +1,8 @@
+twilio
+google-generativeai
+openai-whisper
+setuptools-rust
+fastapi
+uvicorn
+python-multipart
+python-dotenv

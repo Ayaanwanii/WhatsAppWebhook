@@ -1,0 +1,26 @@
+# Runtime artifacts
+audios/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Environments and secrets
+.env
+.env.*
+.venv/
+venv/
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+.cache/
+
+# Build outputs
+build/
+dist/
+
+# Logs
+*.log
+server.log
